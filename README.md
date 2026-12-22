@@ -21,4 +21,4 @@ Desenvolvedor full stack em formação, cursando Análise e Desenvolvimento de S
 
 ## Contato
 
-📧 [mickaelsantos22@hotmail.com](mailto:mickaelsantos22@hotmail.com) · 💼 [linkedin.com/in/mickael-santos-529570290](https://www.linkedin.com/in/mickael-santos-529570290/) · 🎨 [Portfólio de design no Behance](https://www.behance.net/mickaelsousadesigner)
+📧 [mickaelsantos22@hotmail.com](mailto:mickaelsantos22@hotmail.com) · 💼 [linkedin.com/in/mickael-santos-dev](https://www.linkedin.com/in/mickael-santos-dev/) · 🎨 [Portfólio de design no Behance](https://www.behance.net/mickaelsousadesigner)
